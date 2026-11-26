@@ -1,5 +1,13 @@
 [
   {
+    "blog": "Hyde's blog",
+    "blogUrl": "https://seasir.top",
+    "avatar": "",
+    "title": "用 EdgeOne 加速 Cloudflare 图床",
+    "link": "https://seasir.top/posts/Cloudflare-Image/",
+    "date": "Tue, 24 Nov 2026 00:00:00 GMT"
+  },
+  {
     "blog": "Upxuu",
     "blogUrl": "https://upxuu.com",
     "avatar": "",
@@ -11,9 +19,9 @@
     "blog": "Hyde's blog",
     "blogUrl": "https://seasir.top",
     "avatar": "",
-    "title": "用 Cloudflare Workers 自建密码库",
-    "link": "https://seasir.top/posts/nodewarden/",
-    "date": "Thu, 17 Sep 2026 00:00:00 GMT"
+    "title": "Edgeone-Imgbed 完整部署教程",
+    "link": "https://seasir.top/posts/edgeone-imgbed-deploy/",
+    "date": "Thu, 26 Nov 2026 00:00:00 GMT"
   },
   {
     "blog": "inaline的小站",
@@ -46,14 +54,6 @@
     "title": "TV应用管家",
     "link": "https://blog.mxw2024.top/posts/tv-app-manager/",
     "date": "Sun, 15 Feb 2026 00:00:00 GMT"
-  },
-  {
-    "blog": "Hyde's blog",
-    "blogUrl": "https://seasir.top",
-    "avatar": "",
-    "title": "PNPM 11 适配 CNB 构建安全兼容方案",
-    "link": "https://seasir.top/posts/pnpm-workspace/",
-    "date": "Sun, 02 Aug 2026 00:00:00 GMT"
   },
   {
     "blog": "Upxuu",
