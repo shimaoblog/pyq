@@ -64,14 +64,6 @@
     "date": "Sun, 06 Dec 2026 00:00:00 GMT"
   },
   {
-    "blog": "Upxuu",
-    "blogUrl": "https://upxuu.com",
-    "avatar": "",
-    "title": "近况 倒霉的一周",
-    "link": "https://upxuu.com/posts/1121/",
-    "date": "Sat, 21 Nov 2026 09:36:03 GMT"
-  },
-  {
     "blog": "孟轩科技’s blog",
     "blogUrl": "https://blog.mxw2024.top",
     "avatar": "",
@@ -94,6 +86,14 @@
     "title": "友链监控报告",
     "link": "https://blog.mxw2024.top/posts/friend-link-monitor/",
     "date": "Mon, 23 Mar 2026 00:00:00 GMT"
+  },
+  {
+    "blog": "Upxuu",
+    "blogUrl": "https://upxuu.com",
+    "avatar": "",
+    "title": "紧急！waline被披露致命漏洞，可无密钥直接提权（CVE-2026-139984）",
+    "link": "https://upxuu.com/posts/waline-cve-2026-139984/",
+    "date": "Mon, 14 Dec 2026 13:09:00 GMT"
   },
   {
     "blog": "Ziworld",
